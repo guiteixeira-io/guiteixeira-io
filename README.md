@@ -81,3 +81,7 @@
   <br/>
   <sub>INITIATING SHUTDOWN SEQUENCE... 👋</sub>
 </div>
+
+## Versioning
+
+Versions are produced automatically by [semantic-release](https://github.com/semantic-release/semantic-release) on every push to `main`, using Conventional Commits (`feat` = minor, `fix`/`perf` = patch, `BREAKING CHANGE` or `!` = major). Only a git tag and a GitHub Release are created; nothing is committed back to `main`. See the [Releases](../../releases) page for versions and notes.
